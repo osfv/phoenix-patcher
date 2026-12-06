@@ -11,7 +11,16 @@ A native Rust CLI that downloads official Discord Phoenix desktop builds directl
 - **Offline & in-place support**: Patch an already-downloaded `full.distro` offline (`--input`), or patch/restore a local Phoenix executable in place (`patch-file` / `restore`).
 - **macOS ad-hoc signing**: Automatically re-signs patched `.app` bundles with `codesign --force --deep --sign -` when extracting on macOS.
 
-## Build
+## Download
+
+Grab a prebuilt binary from the [latest release](https://github.com/osfv/phoenix-patcher/releases/latest) — no Rust or Node.js required:
+
+- **Windows (x64):** `phoenix-patcher-windows-x64.exe`
+- **macOS (Apple Silicon):** `phoenix-patcher-macos-arm64.tar.gz`
+- **macOS (Intel):** `phoenix-patcher-macos-x64.tar.gz`
+- **Linux (x64):** `phoenix-patcher-linux-x64.tar.gz`
+
+## Build from source
 
 Requires Rust 1.85+ (edition 2024):
 
