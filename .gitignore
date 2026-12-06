@@ -1,0 +1,5 @@
+/target
+/discord-phoenix-*
+*.distro
+*.zip
+*.bak
